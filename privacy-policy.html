@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سياسة الخصوصية | وجيز Wajeez</title>
+    <meta name="description"
+        content="اقرأ سياسة الخصوصية الخاصة بتطبيق وجيز (Wajeez) لمعرفة كيفية جمع بياناتك واستخدامها وحمايتها. خدمة التوصيل السريع في أم درمان، السودان.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Wajeez Team">
+    <link rel="canonical" href="https://wajeezsd.com/privacy-policy.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="سياسة الخصوصية | وجيز">
+    <meta property="og:description" content="تعرّف على كيفية تعامل تطبيق وجيز مع بيانات المستخدمين وحمايتها.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wajeezsd.com/privacy-policy.html">
+    <meta property="og:image" content="https://wajeezsd.com/icons/icon-192x192.png">
+    <meta property="og:locale" content="ar_SD">
+
+    <link rel="icon" type="image/png" href="/icons/icon-192x192.png">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* ── Reset ── */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ── Design Tokens ── */
+        :root {
+            --brand: #0a8754;
+            --brand-dark: #076b42;
+            --brand-light: #e8f5ee;
+            --text-primary: #1a202c;
+            --text-body: #374151;
+            --text-muted: #6b7280;
+            --border: #e5e7eb;
+            --bg: #f9fafb;
+            --white: #ffffff;
+            --radius: 12px;
+            --shadow: 0 1px 4px rgba(0, 0, 0, .07), 0 4px 20px rgba(0, 0, 0, .06);
+            --font: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font);
+            font-size: 1rem;
+            line-height: 1.85;
+            color: var(--text-body);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── Skip Link (Accessibility) ── */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            right: 12px;
+            background: var(--brand);
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 0 0 var(--radius) var(--radius);
+            font-weight: 700;
+            transition: top .2s;
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* ── HEADER ── */
+        header {
+            background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 100%);
+            color: #fff;
+            padding: 56px 24px 48px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            left: -60px;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .06);
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            right: -40px;
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .05);
+        }
+
+        .header-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+
+        .header-logo img {
+            height: 52px;
+            filter: brightness(0) invert(1);
+            object-fit: contain;
+        }
+
+        .header-logo span {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: .5px;
+        }
+
+        header h1 {
+            font-size: clamp(1.6rem, 5vw, 2.4rem);
+            font-weight: 900;
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .last-updated {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, .15);
+            border: 1px solid rgba(255, 255, 255, .25);
+            backdrop-filter: blur(4px);
+            border-radius: 50px;
+            padding: 5px 16px;
+            font-size: .85rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, .9);
+            margin-top: 14px;
+            position: relative;
+        }
+
+        .last-updated::before {
+            content: '📅';
+        }
+
+        /* ── LAYOUT ── */
+        .page-wrapper {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 16px 60px;
+        }
+
+        /* ── TOC ── */
+        .toc-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-right: 4px solid var(--brand);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+            margin: 40px 0 36px;
+            box-shadow: var(--shadow);
+        }
+
+        .toc-card h2 {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--brand);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toc-card h2::before {
+            content: '📋';
+        }
+
+        .toc-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 8px 16px;
+        }
+
+        .toc-list a {
+            color: var(--text-body);
+            text-decoration: none;
+            font-size: .92rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 6px;
+            border-radius: 6px;
+            transition: color .2s, background .2s;
+        }
+
+        .toc-list a::before {
+            content: '›';
+            color: var(--brand);
+            font-size: 1.1rem;
+            font-weight: 900;
+        }
+
+        .toc-list a:hover {
+            color: var(--brand);
+            background: var(--brand-light);
+        }
+
+        /* ── INTRO CARD ── */
+        .intro-card {
+            background: var(--brand-light);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+            margin-bottom: 36px;
+            border-right: 4px solid var(--brand);
+            font-size: .95rem;
+            color: var(--text-body);
+            line-height: 1.9;
+        }
+
+        /* ── SECTIONS ── */
+        .policy-section {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px 36px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+            scroll-margin-top: 24px;
+        }
+
+        .policy-section h2 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--brand-light);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--brand-light);
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .policy-section p {
+            margin-bottom: 14px;
+            color: var(--text-body);
+            font-size: .97rem;
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ── LISTS ── */
+        .policy-section ul,
+        .policy-section ol {
+            margin: 14px 0 14px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .policy-section li {
+            font-size: .97rem;
+            color: var(--text-body);
+            padding-right: 4px;
+            line-height: 1.7;
+        }
+
+        .policy-section ul li {
+            list-style: none;
+            padding-right: 0;
+        }
+
+        .policy-section ul li::before {
+            content: '✓';
+            color: var(--brand);
+            font-weight: 800;
+            margin-left: 8px;
+        }
+
+        /* ── EMPHASIS ── */
+        strong {
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        /* ── DATA TABLE ── */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: .9rem;
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .data-table th {
+            background: var(--brand);
+            color: #fff;
+            padding: 12px 16px;
+            text-align: right;
+            font-weight: 700;
+        }
+
+        .data-table td {
+            padding: 11px 16px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tr:nth-child(even) td {
+            background: var(--bg);
+        }
+
+        .data-table tr:hover td {
+            background: var(--brand-light);
+        }
+
+        /* ── HIGHLIGHT BOX ── */
+        .highlight-box {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 16px 0;
+            font-size: .93rem;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .highlight-box::before {
+            content: '⚠️';
+            flex-shrink: 0;
+        }
+
+        .info-box {
+            background: var(--brand-light);
+            border: 1px solid rgba(10, 135, 84, .25);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 16px 0;
+            font-size: .93rem;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .info-box::before {
+            content: 'ℹ️';
+            flex-shrink: 0;
+        }
+
+        /* ── CONTACT CARD ── */
+        .contact-section {
+            background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+            color: #fff;
+            border-radius: var(--radius);
+            padding: 36px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 1.25rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .contact-section p {
+            color: rgba(255, 255, 255, .85);
+            margin-bottom: 22px;
+            font-size: .97rem;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #fff;
+            color: var(--brand-dark);
+            text-decoration: none;
+            border-radius: 50px;
+            padding: 12px 28px;
+            font-weight: 800;
+            font-size: .95rem;
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .2);
+            color: var(--brand-dark);
+        }
+
+        .contact-btn-wa {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, .15);
+            color: #fff;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, .3);
+            border-radius: 50px;
+            padding: 12px 28px;
+            font-weight: 700;
+            font-size: .95rem;
+            margin-top: 12px;
+            transition: background .2s;
+        }
+
+        .contact-btn-wa:hover {
+            background: rgba(255, 255, 255, .25);
+            color: #fff;
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            background: #1a202c;
+            color: #9ca3af;
+            padding: 32px 24px;
+            text-align: center;
+            font-size: .88rem;
+        }
+
+        footer a {
+            color: #6cba91;
+            text-decoration: none;
+            transition: color .2s;
+        }
+
+        footer a:hover {
+            color: var(--brand);
+        }
+
+        .footer-inner {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .footer-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, .08);
+            margin: 16px 0;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 600px) {
+            .policy-section {
+                padding: 24px 20px;
+            }
+
+            .toc-card {
+                padding: 20px;
+            }
+
+            .toc-list {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .contact-section {
+                padding: 28px 20px;
+            }
+
+            .data-table {
+                font-size: .82rem;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 9px 10px;
+            }
+        }
+
+        /* ── SCROLLBAR ── */
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--brand);
+            border-radius: 3px;
+        }
+
+        /* ── PRINT ── */
+        @media print {
+            header {
+                background: var(--brand) !important;
+                print-color-adjust: exact;
+            }
+
+            .policy-section {
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+
+            .toc-card {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
+
+    <!-- ── HEADER ── -->
+    <header>
+        <a href="/" class="header-logo">
+            <img src="/logo-transparent.png" alt="شعار وجيز" onerror="this.style.display='none'">
+        
+        </a>
+        <h1>سياسة الخصوصية</h1>
+        <p class="last-updated">آخر تحديث: مارس 2026</p>
+    </header>
+
+    <!-- ── MAIN CONTENT ── -->
+    <main id="main-content">
+        <div class="page-wrapper">
+
+            <!-- Table of Contents -->
+            <nav aria-label="محتويات سياسة الخصوصية">
+                <div class="toc-card">
+                    <h2>محتويات الصفحة</h2>
+                    <ul class="toc-list">
+                        <li><a href="#intro">مقدمة</a></li>
+                        <li><a href="#data-collected">البيانات التي نجمعها</a></li>
+                        <li><a href="#how-we-use">كيف نستخدم بياناتك</a></li>
+                        <li><a href="#sharing">مشاركة البيانات</a></li>
+                        <li><a href="#location">بيانات الموقع</a></li>
+                        <li><a href="#security">أمان البيانات</a></li>
+                        <li><a href="#retention">الاحتفاظ بالبيانات</a></li>
+                        <li><a href="#your-rights">حقوقك</a></li>
+                        <li><a href="#children">خصوصية الأطفال</a></li>
+                        <li><a href="#changes">تحديثات السياسة</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Intro -->
+            <div class="intro-card" id="intro">
+                مرحباً بك في <strong>وجيز (Wajeez)</strong>، خدمة التوصيل السريع في أم درمان، السودان. خصوصيتك تهمنا
+                بشكل حقيقي، وهذه الوثيقة تشرح بوضوح ما نجمعه من بيانات ولماذا وكيف نحميها. نرجو قراءتها بعناية.
+            </div>
+
+            <!-- 1. Data Collected -->
+            <section class="policy-section" id="data-collected" aria-labelledby="h-data">
+                <h2 id="h-data"><span class="section-icon">📦</span> البيانات التي نجمعها</h2>
+                <p>نجمع فقط البيانات الضرورية لتقديم خدمتنا. فيما يلي توضيح لأنواع البيانات:</p>
+
+                <table class="data-table" aria-label="أنواع البيانات المجمّعة">
+                    <thead>
+                        <tr>
+                            <th>نوع البيانات</th>
+                            <th>الأمثلة</th>
+                            <th>الغرض</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>بيانات الحساب</strong></td>
+                            <td>الاسم، رقم الهاتف، البريد الإلكتروني</td>
+                            <td>إنشاء حسابك والتواصل معك</td>
+                        </tr>
+                        <tr>
+                            <td><strong>بيانات الموقع</strong></td>
+                            <td>إحداثيات GPS في الوقت الفعلي</td>
+                            <td>ربطك بأقرب كابتن وتتبع التوصيل</td>
+                        </tr>
+                        <tr>
+                            <td><strong>بيانات الطلبات</strong></td>
+                            <td>عناوين الاستلام والتسليم، وصف الشحنة</td>
+                            <td>تنفيذ خدمة التوصيل</td>
+                        </tr>
+                        <tr>
+                            <td><strong>بيانات الجهاز</strong></td>
+                            <td>نوع الجهاز، نظام التشغيل، رمز FCM</td>
+                            <td>إرسال الإشعارات الفورية</td>
+                        </tr>
+                        <tr>
+                            <td><strong>سجلات الاستخدام</strong></td>
+                            <td>وقت الدخول، الصفحات المُزارة، الأخطاء</td>
+                            <td>تحسين أداء التطبيق وتجربة المستخدم</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="info-box">
+                    لا نجمع أي بيانات بطاقات ائتمانية أو معلومات دفع إلكترونية — جميع المدفوعات تتم نقداً عند الاستلام.
+                </div>
+            </section>
+
+            <!-- 2. How We Use -->
+            <section class="policy-section" id="how-we-use" aria-labelledby="h-use">
+                <h2 id="h-use"><span class="section-icon">⚙️</span> كيف نستخدم بياناتك</h2>
+                <p>نستخدم البيانات المجمّعة للأغراض التالية حصراً:</p>
+                <ul>
+                    <li>تسجيل حسابك وإدارة هويتك داخل التطبيق</li>
+                    <li>معالجة طلبات التوصيل وتعيين الكابتن المناسب</li>
+                    <li>تتبع الشحنة في الوقت الفعلي على الخريطة</li>
+                    <li>إرسال إشعارات فورية بتحديثات حالة طلبك</li>
+                    <li>إتاحة التواصل المباشر بينك وبين الكابتن</li>
+                    <li>تحسين الخدمة وإصلاح الأخطاء التقنية</li>
+                    <li>الرد على استفساراتك وشكاواك</li>
+                    <li>الإيفاء بالالتزامات القانونية عند الاقتضاء</li>
+                </ul>
+                <div class="info-box">
+                    لا نستخدم بياناتك في أي أغراض تسويقية من طرف ثالث، ولا نبيعها أو نؤجّرها لأي جهة.
+                </div>
+            </section>
+
+            <!-- 3. Sharing -->
+            <section class="policy-section" id="sharing" aria-labelledby="h-share">
+                <h2 id="h-share"><span class="section-icon">🤝</span> مشاركة البيانات مع أطراف ثالثة</h2>
+                <p>نلتزم بعدم بيع بياناتك الشخصية. قد نشاركها في الحالات المحدودة التالية:</p>
+                <ul>
+                    <li><strong>الكباتن المسجلون:</strong> نشارك اسمك ورقم هاتفك مع الكابتن المعيّن لطلبك فقط لأغراض
+                        التوصيل.</li>
+                <li><strong>MongoDB atlas:</strong> نستخدم خدمات MongoDB atlas لإدارة وتخزين بيانات التطبيق بشكل آمن، وفق <a href="https://www.mongodb.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">سياسة خصوصية MongoDB</a>.</li>
+                    <li><strong>الجهات القانونية:</strong> قد نكشف عن البيانات إذا طلبت ذلك جهة قضائية أو حكومية مختصة
+                        وفق القانون السوداني.</li>
+                </ul>
+            </section>
+
+            <!-- 4. Location -->
+            <section class="policy-section" id="location" aria-labelledby="h-location">
+                <h2 id="h-location"><span class="section-icon">📍</span> بيانات الموقع الجغرافي</h2>
+                <p>يعتمد التطبيق على بيانات الموقع الجغرافي (GPS) كجزء أساسي من خدمة التوصيل:</p>
+                <ul>
+                    <li><strong>المستخدمون (العملاء):</strong> يُستخدم موقعك لتحديد نقطة الاستلام وتتبع الكابتن على
+                        الخريطة.</li>
+                    <li><strong>الكباتن:</strong> يُبث موقعهم للعملاء في الوقت الفعلي أثناء تنفيذ الطلب فقط.</li>
+                    <li>لا نتتبع موقع أي طرف خارج فترة الطلب النشط.</li>
+                </ul>
+                <div class="highlight-box">
+                    يمكنك رفض صلاحية الموقع من إعدادات جهازك، لكن هذا سيمنع تشغيل وظائف التتبع الأساسية في التطبيق.
+                </div>
+            </section>
+
+            <!-- 5. Security -->
+            <section class="policy-section" id="security" aria-labelledby="h-security">
+                <h2 id="h-security"><span class="section-icon">🔒</span> أمان البيانات</h2>
+                <p>نتخذ إجراءات تقنية وتنظيمية معقولة لحماية بياناتك:</p>
+                <ul>
+                    <li>تشفير الاتصالات بين التطبيق والخوادم عبر بروتوكول HTTPS/TLS.</li>
+<li>المصادقة الآمنة وحماية الجلسات (عبر JWT أو Firebase Authentication).</li>
+<li>ضوابط وصول صارمة على مستوى الخوادم وقاعدة بيانات MongoDB، لتقييد الوصول للمعلومات بحيث لا يراها سوى أصحابها فقط.</li>
+<li>تشفير كلمات المرور (Hashing) بخوارزميات معقدة، ولا تُخزَّن أبداً بصيغة نصية واضحة.</li>
+                </ul>
+                <div class="highlight-box">
+                    رغم الجهود المبذولة، لا يمكن لأي نظام إلكتروني ضمان الأمان المطلق بنسبة 100%. في حال اشتبهت باختراق
+                    حسابك فتواصل معنا فوراً.
+                </div>
+            </section>
+
+            <!-- 6. Retention -->
+            <section class="policy-section" id="retention" aria-labelledby="h-retention">
+                <h2 id="h-retention"><span class="section-icon">🗄️</span> مدة الاحتفاظ بالبيانات</h2>
+                <p>نحتفظ ببياناتك للمدة اللازمة لتقديم الخدمة والوفاء بالالتزامات القانونية:</p>
+                <ul>
+                    <li><strong>بيانات الحساب:</strong> محتفظٌ بها طالما حسابك نشط.</li>
+                    <li><strong>بيانات الطلبات:</strong> لمدة 12 شهراً من تاريخ الطلب.</li>
+                    <li><strong>سجلات الأخطاء والأداء:</strong> لمدة 30 يوماً.</li>
+                    <li><strong>بعد حذف الحساب:</strong> نحذف البيانات الشخصية خلال 30 يوم عمل، مع الاحتفاظ بسجلات
+                        مجهولة الهوية للأغراض الإحصائية.</li>
+                </ul>
+            </section>
+
+            <!-- 7. Your Rights -->
+            <section class="policy-section" id="your-rights" aria-labelledby="h-rights">
+                <h2 id="h-rights"><span class="section-icon">⚖️</span> حقوقك كمستخدم</h2>
+                <p>لديك الحقوق التالية فيما يخص بياناتك الشخصية:</p>
+                <ul>
+                    <li><strong>الاطلاع:</strong> طلب نسخة من بياناتك الشخصية المخزّنة لدينا.</li>
+                    <li><strong>التصحيح:</strong> تعديل بيانات غير دقيقة أو ناقصة.</li>
+                    <li><strong>الحذف:</strong> طلب حذف حسابك وبياناتك الشخصية.</li>
+                    <li><strong>إلغاء الموافقة:</strong> سحب موافقتك على معالجة بياناتك في أي وقت.</li>
+                    <li><strong>الاعتراض:</strong> الاعتراض على أي استخدام معين لبياناتك.</li>
+                </ul>
+                <p>لممارسة أي من هذه الحقوق، تواصل معنا عبر <a
+                        href="mailto:wajeezsd@gmail.com">wajeezsd@gmail.com</a> وسنرد خلال 7 أيام عمل.</p>
+            </section>
+
+            <!-- 8. Children -->
+            <section class="policy-section" id="children" aria-labelledby="h-children">
+                <h2 id="h-children"><span class="section-icon">👶</span> خصوصية الأطفال</h2>
+                <p>تطبيق <strong>وجيز</strong> مخصص للمستخدمين الذين تجاوزوا سن <strong>16 عاماً</strong>. لا نجمع عن
+                    قصد أي بيانات من أطفال دون هذا السن. إذا علمت كوالد أو وصي بأن طفلك قدّم بياناته دون موافقتك، تواصل
+                    معنا فوراً لحذف هذه البيانات.</p>
+            </section>
+
+            <!-- 9. Policy Changes -->
+            <section class="policy-section" id="changes" aria-labelledby="h-changes">
+                <h2 id="h-changes"><span class="section-icon">🔄</span> تحديثات سياسة الخصوصية</h2>
+                <p>قد نُحدِّث هذه السياسة من وقت لآخر لمواكبة التغييرات في خدمتنا أو المتطلبات القانونية. عند حدوث تغيير
+                    جوهري، سنُعلمك عبر:</p>
+                <ul>
+                    <li>إشعار داخل التطبيق</li>
+                    <li>تحديث تاريخ "آخر تعديل" في أعلى هذه الصفحة</li>
+                </ul>
+                <p>استمرارك في استخدام التطبيق بعد التحديث يُعدُّ موافقةً على السياسة الجديدة.</p>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="contact-section" id="contact" aria-labelledby="h-contact">
+                <h2 id="h-contact">📬 تواصل مع فريق وجيز</h2>
+                <p>لديك سؤال حول هذه السياسة؟ أو تريد ممارسة أي من حقوقك؟ فريقنا جاهز للمساعدة.</p>
+                <a href="mailto:wajeezsd@gmail.com" class="contact-btn">
+                    ✉️ wajeezsd@gmail.com
+                </a>
+                <br>
+                <a href="https://wa.me/249112046348" target="_blank" rel="noopener noreferrer" class="contact-btn-wa">
+                    💬 واتساب: 0112 046 348
+                </a>
+            </section>
+
+        </div><!-- /.page-wrapper -->
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-inner">
+            <nav class="footer-nav" aria-label="روابط التذييل">
+                <a href="/">الصفحة الرئيسية</a>
+                <a href="/pricing.html">الأسعار</a>
+                <a href="mailto:wajeezsd@gmail.com">تواصل معنا</a>
+            </nav>
+            <div class="footer-divider"></div>
+            <p>© 2025–2026 وجيز (Wajeez) · جميع الحقوق محفوظة</p>
+            <p style="margin-top:6px">
+                خدمة التوصيل السريع في أم درمان، السودان ·
+                <a href="mailto:wajeezsd@gmail.com">wajeezsd@gmail.com</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
